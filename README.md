@@ -7,4 +7,3 @@ En este espacio encontrarás una recopilación de los proyectos y ejercicios que
 Mi objetivo es demostrar las habilidades y experiencias adquiridas, así como mi compromiso con el aprendizaje continuo y la creación de soluciones web funcionales y creativas.
 
 **¡Gracias por visitar mi portafolio! Espero que disfrutes explorando mis proyectos.**
-J
